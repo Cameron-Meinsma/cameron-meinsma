@@ -5,20 +5,20 @@ function App() {
 		<div className="App">
 			<h1>Cameron Meinsma Portfolio</h1>
 			Workflow
-			<ul>
-				<ol>Terminal: Write 'npm start'</ol>
-				<ol>Create Changes</ol>
-				<ol>Save Changes</ol>
-				<ol>VSCode side panel button: Click 'Source Control'</ol>
-				<ol>VSCode Source Control Plus Icon: Click 'Stage Changes'</ol>
-				<ol>VSCode Source Control Message Textbox: Write Message</ol>
-				<ol>VSCode Source Control Commit button: Click 'Commit'</ol>
-				<ol>VSCode Source Control Sync Changes button: Click 'Sync Changes'</ol>
-				<ol>VSCode Popup: Click 'OK'</ol>
-				<ol>Terminal: Hit 'Ctrl+c'</ol>
-				<ol>Terminal: Write 'netlify deploy --prod'</ol>
-				<ol>Repeat</ol>
-			</ul>
+			<ol>
+				<li>Terminal: Write 'npm start'</li>
+				<li>Create Changes</li>
+				<li>Save Changes</li>
+				<li>VSCode side panel button: Click 'Source Contrli'</li>
+				<li>VSCode Source Contrli Plus Icon: Click 'Stage Changes'</li>
+				<li>VSCode Source Contrli Message Textbox: Write Message</li>
+				<li>VSCode Source Contrli Commit button: Click 'Commit'</li>
+				<li>VSCode Source Contrli Sync Changes button: Click 'Sync Changes'</li>
+				<li>VSCode Popup: Click 'OK'</li>
+				<li>Terminal: Hit 'Ctrl+c'</li>
+				<li>Terminal: Write 'netlify deploy --prod'</li>
+				<li>Repeat</li>
+			</ol>
 			<footer>Cameron Meinsma</footer>
 		</div>
 	);
