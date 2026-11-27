@@ -1,0 +1,39 @@
+.Academics {
+	background-color: purple;
+}
+
+.Academics h1 {
+	margin-top: 50px;
+}
+
+.Academics .container-academics {
+	margin: 0 auto;
+	text-align: center;
+	color: black;
+	max-width: 600px;
+	background-color: green;
+}
+
+.Academics .education-group {
+	background-color: yellow;
+}
+
+.Academics .education {
+	background-color: red;
+}
+
+.Academics .key-courses {
+	background-color: blue;
+}
+
+.Academics .certifications-group {
+	background-color: yellow;
+}
+
+.Academics .programming {
+	background-color: red;
+}
+
+.Academics .english {
+	background-color: blue;
+}
