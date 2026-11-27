@@ -1,14 +1,11 @@
 import React from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-	faGraduationCap,
-	faBookOpen,
-	faAward,
-} from "@fortawesome/free-solid-svg-icons";
+import UniDegrees from "../components/UniDegrees";
 
+/* Images */
 import uva_logo from "./images/uva_logo.png";
 import rug_logo from "./images/rug_logo.png";
 
+/* CSS */
 import "./css_pages/academics.css";
 
 const Academics = () => {
@@ -17,48 +14,53 @@ const Academics = () => {
 			<title>Academics</title>
 			<div className="container-academics">
 				<h1>Educational Background</h1>
+				<h6>
+					My academic background, both regarding university degrees as well as
+					certificates which I have achieved outside of that. These diplomas and
+					certificates have shaped me into the tech enthusiast that I am today.
+				</h6>
 				<div className="education-group">
 					<div className="education">
-						<h2>Education {<FontAwesomeIcon icon={faGraduationCap} />}</h2>
-						<div className="container">
-							<div className="row justify-content-evenly degrees">
-								<div className="col-5 master-container">
-									<img src={rug_logo} alt="University of Groningen Logo" />{" "}
-									<span className="uni">University of Groningen</span>
-									<br />
-									<div className="degree-title">MA</div>{" "}
-									<div className="degree-name">
-										Communication & Information Studies
-									</div>
-									<br />
-									<div className="degree-specialization">
-										Digital Humanities
-									</div>
-									<br />
-									<div className="degree-date">Sep '25 - Aug '26</div>
-								</div>
-								<div className="col-5 bachelor-container">
-									<img src={uva_logo} alt="University of Amsterdam Logo" />{" "}
-									<span className="uni">University of Amsterdam</span>
-									<br />
-									<div className="degree-title">BA</div>{" "}
-									<div className="degree-name">Media and Information</div>
-									<br />
-									<div className="degree-specialization">
-										Cultural Information Studies
-									</div>
-									<br />
-									<div className="degree-date">Sep '21 - May '25</div>
-								</div>
+						<h2>Education</h2>
+						<div className="row justify-content-evenly degrees">
+							<div className="col-5 degree-container">
+								<UniDegrees
+									uni_link="https://www.rug.nl/"
+									logo={rug_logo}
+									alt="University of Groningen"
+									uni_name="University of Groningen"
+									degree_link="https://www.rug.nl/masters/digital-humanities/"
+									degree_title="Master of Arts"
+									degree_name="Communication & Information Studies"
+									sepcialization="Digital Humanities"
+									date="Sep '25 - Aug '26"
+									cgpa={7.65}
+									degree_skills="Python, Machine Learning, & MySQL"
+								/>
+							</div>
+							<div className="col-5 degree-container">
+								<UniDegrees
+									uni_link="https://www.uva.nl/en"
+									logo={uva_logo}
+									alt="University of Amsterdam"
+									uni_name="University of Amsterdam"
+									degree_link="https://www.uva.nl/en/bachelors/bachelorsprogrammes/media-and-information"
+									degree_title="Bachelor of Arts"
+									degree_name="Media and Information"
+									sepcialization="Cultural Information Studies"
+									cgpa={7.93}
+									date="Sep '21 - May '25"
+									degree_skills="Academic Research & Writing, & Python"
+								/>
 							</div>
 						</div>
 					</div>
 					<div className="key-courses">
-						<h3>Key courses {<FontAwesomeIcon icon={faBookOpen} />}</h3>
+						<h3>Key courses</h3>
 					</div>
 				</div>
 				<div className="certifications-group">
-					<h2>Certifications {<FontAwesomeIcon icon={faAward} />}</h2>
+					<h2>Certifications</h2>
 					<div className="programming">
 						<h3>Programming</h3>
 					</div>
