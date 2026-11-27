@@ -17,6 +17,34 @@ const Academics = () => {
 				<div className="education-group">
 					<div className="education">
 						<h2>Education {<FontAwesomeIcon icon={faGraduationCap} />}</h2>
+						<div className="degrees">
+							<div className="row">
+								<div className="col-6 master">
+									<div className="master-container">
+										<span className="degree-title">Master of Arts</span>
+										<br />
+										<span className="degree-name">
+											Communication & Information Studies
+										</span>
+										<br />
+										<span className="degree-specialization">
+											Digital Humanities
+										</span>
+									</div>
+								</div>
+								<div className="col-6 bachelor">
+									<div className="bachelor-container">
+										<span className="degree-title">Bachelor of Arts</span>
+										<br />
+										<span className="degree-name">Media and Information</span>
+										<br />
+										<span className="degree-specialization">
+											Cultural Information Studies
+										</span>
+									</div>
+								</div>
+							</div>
+						</div>
 					</div>
 					<div className="key-courses">
 						<h3>Key courses {<FontAwesomeIcon icon={faBookOpen} />}</h3>
