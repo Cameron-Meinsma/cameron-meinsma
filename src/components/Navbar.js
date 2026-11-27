@@ -3,8 +3,8 @@ import { Nav, NavLink, NavMenu } from "./NavbarElements";
 
 const Navbar = () => {
 	return (
-		<div className="Navbar">
-			<Nav>
+		<div className="Navbar fixed-top">
+			<Nav className="justify-content-end">
 				<NavMenu>
 					<NavLink to="./">Home</NavLink>
 					<NavLink to="/about">About</NavLink>
