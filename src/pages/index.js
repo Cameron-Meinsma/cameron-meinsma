@@ -3,6 +3,7 @@ import React from "react";
 const Home = () => {
 	return (
 		<div className="Home">
+			<title>Home</title>
 			<h1>Cameron Meinsma Portfolio Home</h1>
 			Workflow
 			<ol>
