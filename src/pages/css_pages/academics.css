@@ -1,24 +1,32 @@
-.Academics {
-	background-color: purple;
+/* images */
+.Academics img {
+	max-width: 40px;
+	margin-bottom: 15px;
 }
 
+/* headings */
 .Academics h1,
 .Academics h2,
 .Academics h3 {
 	font-weight: 700;
+	text-align: center;
 }
 
 .Academics h1 {
 	padding: 150px 0px;
 }
 
+/* body */
+
 .Academics .container-academics {
+	text-align: left !important;
 	margin: 0 auto;
 	text-align: center;
-	color: black;
-	max-width: 875px;
+	color: #fff !important;
 	background-color: green;
 }
+
+/* education-group */
 
 .Academics .education-group {
 	background-color: yellow;
@@ -32,30 +40,25 @@
 	background-color: red;
 }
 
-.Academics .degrees {
-	text-align: left;
-}
-
-.Academics .master-container {
-	margin: 40px 20px 50px 40px;
-	padding: 20px;
-	border-radius: 20px;
-	background-color: #fff;
-}
-
+/* education-group degrees */
+.Academics .master-container,
 .Academics .bachelor-container {
-	margin: 40px 40px 50px 20px;
-	padding: 20px;
+	min-height: 300px;
+	max-width: 450px;
+	padding: 40px 35px;
 	border-radius: 20px;
-	background-color: #fff;
+	background-color: #2a2a2a;
 }
 
-.Academics .degree-title {
-	font-size: 17.5px;
+/* education-group degrees inside visible container */
+.Academics .uni {
+	display: inline-block;
+	vertical-align: middle;
 }
 
+.Academics .degree-title,
 .Academics .degree-name {
-	font-size: 22.5px;
+	font-size: 25px;
 	font-weight: 600;
 }
 
@@ -64,9 +67,18 @@
 	font-weight: 500;
 }
 
+.Academics .degree-date {
+	font-size: 15px;
+	margin-top: 15px;
+}
+
+/* courses */
+
 .Academics .key-courses {
 	background-color: blue;
 }
+
+/* certifications-group */
 
 .Academics .certifications-group {
 	background-color: rgb(0, 204, 255);

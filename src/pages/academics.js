@@ -6,6 +6,9 @@ import {
 	faAward,
 } from "@fortawesome/free-solid-svg-icons";
 
+import uva_logo from "./images/uva_logo.png";
+import rug_logo from "./images/rug_logo.png";
+
 import "./css_pages/academics.css";
 
 const Academics = () => {
@@ -17,31 +20,35 @@ const Academics = () => {
 				<div className="education-group">
 					<div className="education">
 						<h2>Education {<FontAwesomeIcon icon={faGraduationCap} />}</h2>
-						<div className="degrees">
-							<div className="row">
-								<div className="col-6 master">
-									<div className="master-container">
-										<span className="degree-title">Master of Arts</span>
-										<br />
-										<span className="degree-name">
-											Communication & Information Studies
-										</span>
-										<br />
-										<span className="degree-specialization">
-											Digital Humanities
-										</span>
+						<div className="container">
+							<div className="row justify-content-evenly degrees">
+								<div className="col-5 master-container">
+									<img src={rug_logo} alt="University of Groningen Logo" />{" "}
+									<span className="uni">University of Groningen</span>
+									<br />
+									<div className="degree-title">MA</div>{" "}
+									<div className="degree-name">
+										Communication & Information Studies
 									</div>
+									<br />
+									<div className="degree-specialization">
+										Digital Humanities
+									</div>
+									<br />
+									<div className="degree-date">Sep '25 - Aug '26</div>
 								</div>
-								<div className="col-6 bachelor">
-									<div className="bachelor-container">
-										<span className="degree-title">Bachelor of Arts</span>
-										<br />
-										<span className="degree-name">Media and Information</span>
-										<br />
-										<span className="degree-specialization">
-											Cultural Information Studies
-										</span>
+								<div className="col-5 bachelor-container">
+									<img src={uva_logo} alt="University of Amsterdam Logo" />{" "}
+									<span className="uni">University of Amsterdam</span>
+									<br />
+									<div className="degree-title">BA</div>{" "}
+									<div className="degree-name">Media and Information</div>
+									<br />
+									<div className="degree-specialization">
+										Cultural Information Studies
 									</div>
+									<br />
+									<div className="degree-date">Sep '21 - May '25</div>
 								</div>
 							</div>
 						</div>
