@@ -6,6 +6,7 @@ import {
 	faAward,
 	faBarsProgress,
 } from "@fortawesome/free-solid-svg-icons";
+import "./css_components/UniDegrees.css";
 
 const UniDegrees = ({
 	uni_link,
@@ -16,7 +17,7 @@ const UniDegrees = ({
 	degree_title,
 	degree_name,
 	sepcialization,
-	date,
+	degree_date,
 	cgpa,
 	degree_skills,
 }) => {
@@ -36,13 +37,13 @@ const UniDegrees = ({
 				<div className="degree-name">{degree_name}</div>
 				<div className="degree-specialization">{sepcialization}</div>
 			</a>
-			<div className="degree-date">
-				<FontAwesomeIcon icon={faCalendarDays} />
-				{date}
-			</div>
 			<div className="cgpa">
 				<FontAwesomeIcon icon={faAward} />
 				CGPA: {cgpa} / 10
+			</div>
+			<div className="degree-date">
+				<FontAwesomeIcon icon={faCalendarDays} />
+				{degree_date}
 			</div>
 			<div className="degree-skills">
 				<FontAwesomeIcon icon={faBarsProgress} />

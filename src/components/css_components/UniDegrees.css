@@ -1,0 +1,35 @@
+/* education-group degrees inside visible container */
+.Academics .UniDegrees .uni {
+	margin-bottom: 20px;
+}
+
+.Academics .UniDegrees .uni img {
+	max-width: 40px;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.Academics .UniDegrees .degree-title {
+	font-size: 15px;
+}
+
+.Academics .UniDegrees .degree-name {
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.Academics .UniDegrees .degree-specialization {
+	font-size: 17.5px;
+	font-weight: 500;
+}
+
+.Academics .UniDegrees .degree-specialization {
+	margin-bottom: 15px;
+}
+
+.Academics .UniDegrees .degree-date,
+.Academics .UniDegrees .cgpa,
+.Academics .UniDegrees .degree-skills {
+	font-size: 15px;
+	color: #b6b6b6;
+}
