@@ -1,3 +1,17 @@
+:root {
+	--primary-color: #8d62dd;
+}
+
+.Academics a {
+	color: #fff;
+	text-decoration: none;
+}
+
+.Academics a:hover {
+	color: var(--primary-color);
+	transition: all 75ms ease-in-out;
+}
+
 .Academics .container-academics {
 	max-width: 800px;
 }
@@ -16,7 +30,7 @@
 
 .Academics h6 {
 	text-align: center;
-	margin: 45px 0px 100px;
+	margin: 45px 0px 75px;
 }
 
 /* body */
@@ -28,16 +42,9 @@
 }
 
 /* education-group */
-.Academics .education-group {
-	background-color: yellow;
-}
-
-.Academics .education h2 {
-	padding: 50px;
-}
-
-.Academics .education {
-	background-color: red;
+.Academics .education h2,
+.Academics .key-courses h3 {
+	padding: 0px 0px 50px;
 }
 
 /* education-group degrees */
@@ -50,68 +57,27 @@
 	margin-bottom: 50px;
 }
 
-/* education-group degrees inside visible container */
-.Academics a {
-	color: #fff;
-	text-decoration: none;
-}
-
-.Academics a:hover {
-	color: #8d62dd;
-	transition: all 75ms ease-in-out;
-}
-
-.Academics .uni {
-	margin-bottom: 20px;
-}
-
-.Academics .uni img {
-	max-width: 40px;
-	display: inline-block;
-	vertical-align: middle;
-}
-
-.Academics .degree-title {
-	font-size: 15px;
-}
-
-.Academics .degree-name {
-	font-size: 20px;
-	font-weight: 600;
-}
-
-.Academics .degree-specialization {
-	font-size: 17.5px;
-	font-weight: 500;
-}
-
-.Academics .degree-date {
-	margin-top: 15px;
-}
-
-.Academics .degree-date,
-.Academics .cgpa,
-.Academics .degree-skills {
-	font-size: 15px;
-	color: #b6b6b6;
+.Academics .degree-container:hover {
+	box-shadow: 0px 15px 30px var(--primary-color);
+	transform: scale(1.025);
+	transition: all 200ms ease-in-out;
 }
 
 /* courses */
+/* key-courses */
+.Academics .course-container {
+	min-height: 300px;
+	max-width: 450px;
+	padding: 40px 35px;
+	border-radius: 20px;
+	background-color: #2a2a2a;
+	margin-bottom: 50px;
+}
 
-.Academics .key-courses {
-	background-color: blue;
+.Academics .course-container:hover {
+	box-shadow: 0px 15px 30px var(--primary-color);
+	transform: scale(1.025);
+	transition: all 200ms ease-in-out;
 }
 
 /* certifications-group */
-
-.Academics .certifications-group {
-	background-color: rgb(0, 204, 255);
-}
-
-.Academics .programming {
-	background-color: rgb(255, 153, 0);
-}
-
-.Academics .english {
-	background-color: rgb(247, 0, 255);
-}

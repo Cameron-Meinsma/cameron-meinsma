@@ -1,0 +1,15 @@
+/* education-group key courses inside visible container */
+.Academics .KeyCourses .course {
+	font-size: 17.5px;
+	font-weight: 600;
+	padding-bottom: 15px;
+}
+
+.Academics .KeyCourses .course-description {
+	margin-top: 15px;
+}
+
+.Academics .KeyCourses .gpa,
+.Academics .KeyCourses .course-skills {
+	color: #b6b6b6;
+}
