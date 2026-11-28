@@ -1,3 +1,27 @@
+:root {
+	--primary-color: #8d62dd;
+	--primary-text: #fff;
+	--secondary-text: #b6b6b6;
+	--container-background: #2a2a2a;
+	--website-background: #141414;
+}
+
+/* education-group degrees */
+.Academics .degree-container .UniDegrees {
+	min-height: 250px;
+	padding: 40px 35px;
+	border-radius: 20px;
+	background-color: var(--container-background);
+	border: 2.5px solid var(--primary-color);
+}
+
+.Academics .degree-container .UniDegrees:hover {
+	box-shadow: 0px 15px 30px var(--primary-color);
+	transform: scale(1.025);
+	border: 3px solid var(--primary-color);
+	transition: all 200ms ease-in-out;
+}
+
 /* education-group degrees inside visible container */
 .Academics .UniDegrees .uni {
 	margin-bottom: 20px;
@@ -31,5 +55,5 @@
 .Academics .UniDegrees .cgpa,
 .Academics .UniDegrees .degree-skills {
 	font-size: 15px;
-	color: #b6b6b6;
+	color: var(--secondary-text);
 }

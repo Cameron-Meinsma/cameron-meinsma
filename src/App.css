@@ -1,3 +1,11 @@
+:root {
+	--primary-color: #8d62dd;
+	--primary-text: #fff;
+	--secondary-text: #b6b6b6;
+	--container-background: #2a2a2a;
+	--website-background: #141414;
+}
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
 .App {

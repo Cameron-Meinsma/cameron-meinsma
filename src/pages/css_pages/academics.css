@@ -1,9 +1,13 @@
 :root {
 	--primary-color: #8d62dd;
+	--primary-text: #fff;
+	--secondary-text: #b6b6b6;
+	--container-background: #2a2a2a;
+	--website-background: #141414;
 }
 
 .Academics a {
-	color: #fff;
+	color: var(--primary-text);
 	text-decoration: none;
 }
 
@@ -12,16 +16,13 @@
 	transition: all 75ms ease-in-out;
 }
 
-.Academics .container-academics {
-	max-width: 800px;
-}
-
 /* headings */
 .Academics h1,
 .Academics h2,
 .Academics h3 {
 	font-weight: 700;
 	text-align: center;
+	margin: 50px 0px 30px;
 }
 
 .Academics h1 {
@@ -30,54 +31,20 @@
 
 .Academics h6 {
 	text-align: center;
-	margin: 45px 0px 75px;
+	margin: 50px 0px 100px;
 }
 
 /* body */
 .Academics .container-academics {
 	text-align: left !important;
 	margin: 0 auto;
-	text-align: center;
-	color: #fff;
+	color: var(--primary-text);
 }
 
 /* education-group */
 .Academics .education h2,
 .Academics .key-courses h3 {
 	padding: 0px 0px 50px;
-}
-
-/* education-group degrees */
-.Academics .degree-container {
-	min-height: 300px;
-	max-width: 450px;
-	padding: 40px 35px;
-	border-radius: 20px;
-	background-color: #2a2a2a;
-	margin-bottom: 50px;
-}
-
-.Academics .degree-container:hover {
-	box-shadow: 0px 15px 30px var(--primary-color);
-	transform: scale(1.025);
-	transition: all 200ms ease-in-out;
-}
-
-/* courses */
-/* key-courses */
-.Academics .course-container {
-	min-height: 300px;
-	max-width: 450px;
-	padding: 40px 35px;
-	border-radius: 20px;
-	background-color: #2a2a2a;
-	margin-bottom: 50px;
-}
-
-.Academics .course-container:hover {
-	box-shadow: 0px 15px 30px var(--primary-color);
-	transform: scale(1.025);
-	transition: all 200ms ease-in-out;
 }
 
 /* certifications-group */
