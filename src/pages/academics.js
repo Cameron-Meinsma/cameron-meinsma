@@ -1,6 +1,7 @@
 import React from "react";
 import AllUniDegrees from "../components/AllUniDegrees";
 import AllKeyCourses from "../components/AllKeyCourses";
+import AllCertifications from "../components/AllCertifications";
 
 /* CSS */
 import "./css_pages/academics.css";
@@ -20,13 +21,7 @@ const Academics = () => {
 					<AllKeyCourses />
 				</div>
 				<div className="certifications-group">
-					<h2>Certifications</h2>
-					<div className="programming">
-						<h3>Programming</h3>
-					</div>
-					<div className="english">
-						<h3>English</h3>
-					</div>
+					<AllCertifications />
 				</div>
 			</div>
 		</div>
