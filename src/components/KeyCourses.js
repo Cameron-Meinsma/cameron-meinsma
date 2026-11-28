@@ -9,14 +9,27 @@ import {
 import "./css_components/KeyCourses.css";
 
 const KeyCourses = ({
+	uni_taught,
 	course_catalogue_link,
 	course_name,
 	gpa,
 	course_skills,
 	course_description,
 }) => {
+	let uni_taught_badge = null;
+	if (uni_taught === "UvA") {
+		uni_taught_badge = (
+			<span className="badge uni-taught uni-taught-uva">{uni_taught}</span>
+		);
+	} else {
+		uni_taught_badge = (
+			<span className="badge uni-taught uni-taught-ug">{uni_taught}</span>
+		);
+	}
+
 	return (
 		<div className="KeyCourses">
+			{uni_taught_badge}
 			<div className="course">
 				<a href={course_catalogue_link} target="_blank" rel="noreferrer">
 					<FontAwesomeIcon icon={faBookBookmark} />

@@ -3,13 +3,14 @@ import KeyCourses from "../components/KeyCourses";
 
 const AllKeyCourses = () => {
 	return (
-		<div className="key-courses">
+		<div className="AllKeyCourses">
 			<h3>Key Courses</h3>
 			<div className="container">
 				<div className="row gx-4 courses">
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UvA"
 								course_catalogue_link="https://coursecatalogue.uva.nl/nl/vakken/2023/1/44806"
 								course_name="Data Representations, Tools and Techniques"
 								gpa={10}
@@ -21,6 +22,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UvA"
 								course_catalogue_link="https://coursecatalogue.uva.nl/en/courses/2022/1/36497"
 								course_name="Digital Humanities Lab"
 								gpa={9.4}
@@ -32,6 +34,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UvA"
 								course_catalogue_link="https://coursecatalogue.uva.nl/en/courses/2021/1/31507"
 								course_name="Doing Media Studies 2"
 								gpa={9}
@@ -43,6 +46,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UG"
 								course_catalogue_link="https://ocasys.rug.nl/2025-2026/catalog/course/LHU001M05"
 								course_name="Analyzing Data"
 								gpa={8.8}
@@ -54,6 +58,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UG"
 								course_catalogue_link="https://ocasys.rug.nl/2025-2026/catalog/course/LHU011M05"
 								course_name="Digital Humanities: Tools and Methods"
 								gpa={8.7}
@@ -65,6 +70,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UG"
 								course_catalogue_link="https://ocasys.rug.nl/2025-2026/catalog/course/LHU012M05"
 								course_name="Collecting Data"
 								gpa={8.3}
@@ -76,6 +82,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UvA"
 								course_catalogue_link="https://coursecatalogue.uva.nl/nl/vakken/2023/1/43967"
 								course_name="Programming 1"
 								gpa={7.5}
@@ -87,6 +94,7 @@ const AllKeyCourses = () => {
 					<div className="col-4">
 						<div className="course-container">
 							<KeyCourses
+								uni_taught="UG"
 								course_catalogue_link="https://ocasys.rug.nl/2025-2026/catalog/course/LHU010M05"
 								course_name="Database Design"
 								gpa={7.2}
