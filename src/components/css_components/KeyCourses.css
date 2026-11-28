@@ -6,8 +6,11 @@
 	--website-background: #141414;
 }
 
-/* courses */
 /* key-courses */
+.Academics .AllKeyCourses h3 {
+	margin: 75px 0px 50px;
+}
+
 .Academics .course-container .KeyCourses {
 	min-height: 310px;
 	max-width: 450px;
@@ -26,6 +29,20 @@
 }
 
 /* education-group key courses inside visible container */
+.Academics .KeyCourses .uni-taught {
+	float: right;
+}
+
+.Academics .KeyCourses .uni-taught-uva {
+	background-color: #1b1918;
+	color: #fff;
+}
+
+.Academics .KeyCourses .uni-taught-ug {
+	background-color: #dc002d;
+	color: #fff;
+}
+
 .Academics .KeyCourses .course {
 	font-size: 17.5px;
 	font-weight: 600;

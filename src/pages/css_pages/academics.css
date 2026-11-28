@@ -22,16 +22,15 @@
 .Academics h3 {
 	font-weight: 700;
 	text-align: center;
-	margin: 50px 0px 30px;
 }
 
 .Academics h1 {
-	padding: 150px 0px 0px;
+	padding: 175px 0px 40px;
 }
 
 .Academics h6 {
 	text-align: center;
-	margin: 50px 0px 100px;
+	margin-bottom: 85px;
 }
 
 /* body */
@@ -40,11 +39,3 @@
 	margin: 0 auto;
 	color: var(--primary-text);
 }
-
-/* education-group */
-.Academics .education h2,
-.Academics .key-courses h3 {
-	padding: 0px 0px 50px;
-}
-
-/* certifications-group */
