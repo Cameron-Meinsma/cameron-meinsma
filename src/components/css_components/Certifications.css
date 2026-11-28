@@ -1,0 +1,76 @@
+:root {
+	--primary-color: #8d62dd;
+	--primary-text: #fff;
+	--secondary-text: #b6b6b6;
+	--container-background: #2a2a2a;
+	--website-background: #141414;
+}
+
+/* certifications */
+.Academics .AllCertifications h2 {
+	margin: 75px 0px 50px;
+}
+
+.Academics .AllCertifications h3 {
+	margin-bottom: 50px;
+}
+
+.Academics .programming .certifications-container .Certifications {
+	min-height: 400px;
+}
+
+.Academics .english .certifications-container .Certifications {
+	min-height: 420px;
+}
+
+.Academics .certifications-container .Certifications {
+	max-width: 450px;
+	padding: 40px 35px;
+	border-radius: 20px;
+	background-color: var(--container-background);
+	margin-bottom: 50px;
+	border: 2.5px solid var(--secondary-text);
+}
+
+.Academics .certifications-container .Certifications:hover {
+	box-shadow: 0px 5px 10px var(--secondary-text);
+	transform: scale(1.025);
+	border: 2.5px solid var(--secondary-text);
+	transition: all 200ms ease-in-out;
+}
+
+/* education-group key courses inside visible container */
+.Academics .Certifications .certification-company {
+	margin-bottom: 10px;
+}
+
+.Academics .Certifications .certification-company-shecodes {
+	background-color: #7f4cf0;
+}
+
+.Academics .Certifications .certification-company-nuffic {
+	background-color: #5467ae;
+}
+
+.Academics .Certifications .certification-company-anglia-examinations {
+	background-color: #0082c0;
+}
+
+.Academics .Certifications .certification-company-international-baccalaureate {
+	background-color: #014c8e;
+}
+
+.Academics .Certifications .certification {
+	font-size: 17.5px;
+	font-weight: 600;
+	padding-bottom: 15px;
+}
+
+.Academics .Certifications .certification-description {
+	margin-top: 15px;
+}
+
+.Academics .Certifications .certification-date,
+.Academics .Certifications .certification-skills {
+	color: var(--secondary-text);
+}
