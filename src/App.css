@@ -1,14 +1,54 @@
 :root {
-	--primary-color: #8d62dd;
-	--primary-text: #fff;
-	--secondary-text: #b6b6b6;
-	--container-background: #2a2a2a;
-	--website-background: #141414;
+	--headings: #348e74;
+	--border-color: #264653;
+	--primary-text: #213e49;
+	--secondary-text: #2a9d8f;
+	--container-background: #f9f7f0;
+	--container-shadow: #424141;
+	--website-background: #f0e8d8;
 }
 
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.cdnfonts.com/css/anime-ace");
 
 .App {
-	background-color: #141414;
-	font-family: "Inter", sans-serif;
+	background-color: var(--website-background);
+	font-family: "Anime Ace", "Bangers", system-ui, sans-serif;
+}
+
+.App h1,
+.App h2,
+.App h3,
+.App h4,
+.App h5,
+.App h6 {
+	font-family: "Bangers";
+	color: var(--headings);
+}
+
+.App h1 {
+	letter-spacing: 4px;
+	font-size: 64px;
+}
+
+.App h2 {
+	letter-spacing: 4px;
+	font-size: 50px;
+}
+
+.App h3 {
+	letter-spacing: 4px;
+	font-size: 45px;
+}
+
+.App h4,
+.App h5,
+.App h6 {
+	letter-spacing: 1.5px;
+	font-size: 30px;
+}
+
+.App h6 {
+	margin: 0 auto;
+	max-width: 700px;
 }
