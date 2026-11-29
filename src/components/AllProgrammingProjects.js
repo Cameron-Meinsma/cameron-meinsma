@@ -12,7 +12,6 @@ import collecting_data_assignment_3_resubmission from "../pages/images/collectin
 const AllProgrammingProjects = () => {
 	return (
 		<div className="AllProgrammingProjects">
-			<h2>Programming Projects</h2>
 			<div className="uni-projects">
 				<div className="container">
 					<div className="row gy-4 programming-projects">
