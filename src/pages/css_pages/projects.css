@@ -1,0 +1,23 @@
+/* headings */
+.Projects .row-spacing {
+	padding-top: 125px;
+}
+
+.Projects h1,
+.Projects h2,
+.Projects h3 {
+	font-weight: 700;
+	text-align: center;
+}
+
+.Projects h6 {
+	text-align: center;
+	margin-bottom: 85px !important;
+}
+
+/* body */
+.Projects .container-projects {
+	text-align: left !important;
+	margin: 0 auto;
+	color: var(--primary-text);
+}

@@ -1,0 +1,74 @@
+/* programming-projects */
+.Projects .AllProgrammingProjects h2 {
+	margin: 75px 0px 50px;
+}
+
+/* badge color */
+.Projects .ProgrammingProjects .programming-project-company {
+	float: right;
+}
+
+.Projects .ProgrammingProjects .programming-project-company-shecodes {
+	background-color: #7f4cf0;
+}
+
+.Projects .ProgrammingProjects .programming-project-company-uva {
+	background-color: #1b1918;
+}
+
+.Projects .ProgrammingProjects .programming-project-company-ug {
+	background-color: #dc002d;
+}
+
+/* programming projects inside visible container */
+.Projects .AllProgrammingProjects .card-img-top {
+	width: 100%;
+	height: 20vw;
+	object-fit: cover;
+}
+
+.Projects .ProgrammingProjects .programming-project-name {
+	font-size: 20px;
+	font-weight: 600;
+	padding-bottom: 5px;
+}
+
+.Projects .ProgrammingProjects .programming-project-description {
+	margin-top: 15px;
+}
+
+.Projects .ProgrammingProjects .programming-project-skills {
+	color: var(--secondary-text);
+}
+
+.Projects .ProgrammingProjectsFooter .card-footer {
+	border-top: 0;
+	background-color: var(--container-backbround);
+}
+
+.Projects .ProgrammingProjectsFooter .btn {
+	text-decoration: none;
+	color: #fff;
+	border-radius: 0px;
+	border: 3px solid var(--border-color) !important;
+}
+
+.Projects .ProgrammingProjectsFooter .btn:hover {
+	background-color: var(--container-backbround);
+	border: 3px solid var(--border-color);
+	color: var(--primary-text);
+}
+
+.Projects .ProgrammingProjectsFooter .github {
+	border: none;
+	background-color: var(--border-color);
+	padding: 12.5px;
+	text-align: center;
+}
+
+.Projects .ProgrammingProjectsFooter .live-demo {
+	border: none;
+	background-color: var(--border-color);
+	padding: 12.5px;
+	text-align: center;
+}
