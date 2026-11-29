@@ -32,3 +32,15 @@
 	text-decoration: none;
 	padding-top: 10px;
 }
+
+.About a div {
+	position: relative;
+	background: linear-gradient(var(--primary-text), var(--primary-text)) left
+		bottom no-repeat;
+	background-size: 0% 2px;
+	transition: all 200ms ease-in-out;
+}
+
+.About a div:hover {
+	background-size: 100% 3px;
+}
