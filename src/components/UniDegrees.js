@@ -30,12 +30,14 @@ const UniDegrees = ({
 				</a>
 			</div>
 			<a href={degree_link} target="_blank" rel="noreferrer">
-				<div className="degree-title">
+				<span className="degree-title">
 					<FontAwesomeIcon icon={faGraduationCap} />
 					{degree_title}
-				</div>
-				<div className="degree-name">{degree_name}</div>
-				<div className="degree-specialization">{sepcialization}</div>
+				</span>
+				<br />
+				<span className="degree-name">{degree_name}</span>
+				<br />
+				<span className="degree-specialization">{sepcialization}</span>
 			</a>
 			<div className="cgpa">
 				<FontAwesomeIcon icon={faAward} />
