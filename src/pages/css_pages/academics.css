@@ -1,11 +1,3 @@
-:root {
-	--primary-color: #8d62dd;
-	--primary-text: #fff;
-	--secondary-text: #b6b6b6;
-	--container-background: #2a2a2a;
-	--website-background: #141414;
-}
-
 .Academics a {
 	color: var(--primary-text);
 	text-decoration: none;
@@ -17,6 +9,10 @@
 }
 
 /* headings */
+.Academics .row-spacing {
+	padding-top: 125px;
+}
+
 .Academics h1,
 .Academics h2,
 .Academics h3 {
@@ -24,13 +20,9 @@
 	text-align: center;
 }
 
-.Academics h1 {
-	padding: 175px 0px 40px;
-}
-
 .Academics h6 {
 	text-align: center;
-	margin-bottom: 85px;
+	margin-bottom: 85px !important;
 }
 
 /* body */

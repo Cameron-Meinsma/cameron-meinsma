@@ -1,30 +1,19 @@
-:root {
-	--primary-color: #8d62dd;
-	--primary-text: #fff;
-	--secondary-text: #b6b6b6;
-	--container-background: #2a2a2a;
-	--website-background: #141414;
-}
-
 /* key-courses */
 .Academics .AllKeyCourses h3 {
 	margin: 75px 0px 50px;
 }
 
-.Academics .course-container .KeyCourses {
-	min-height: 310px;
-	max-width: 450px;
-	padding: 40px 35px;
-	border-radius: 20px;
+.card {
 	background-color: var(--container-background);
-	margin-bottom: 50px;
-	border: 2.5px outset var(--secondary-text);
+	border: 7.5px solid var(--border-color);
+	transition: all 200ms ease-in-out;
+	border-radius: 0px;
 }
 
-.Academics .course-container .KeyCourses:hover {
-	box-shadow: 5px 10px 20px var(--secondary-text);
-	transform: scale(1.025);
-	border: 2.5px inset var(--secondary-text);
+.card:hover {
+	box-shadow: 10px 10px 0px var(--container-shadow);
+	background-color: var(--website-background);
+	border: 7.5px solid var(--border-color);
 	transition: all 200ms ease-in-out;
 }
 
@@ -35,18 +24,28 @@
 
 .Academics .KeyCourses .uni-taught-uva {
 	background-color: #1b1918;
-	color: #fff;
 }
 
 .Academics .KeyCourses .uni-taught-ug {
 	background-color: #dc002d;
-	color: #fff;
 }
 
 .Academics .KeyCourses .course {
 	font-size: 17.5px;
 	font-weight: 600;
 	padding-bottom: 15px;
+}
+
+.Academics .KeyCourses a {
+	position: relative;
+	background: linear-gradient(var(--primary-text), var(--primary-text)) left
+		bottom no-repeat;
+	background-size: 0% 2px;
+	transition: all 200ms ease-in-out;
+}
+
+.Academics .KeyCourses a:hover {
+	background-size: 100% 3px;
 }
 
 .Academics .KeyCourses .course-description {

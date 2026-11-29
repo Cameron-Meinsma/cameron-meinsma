@@ -2,21 +2,21 @@ import { NavLink as Link } from "react-router-dom";
 import styled from "styled-components";
 
 export const Nav = styled.nav`
-	background-color: #141414;
+	background-color: var(--website-background);
 	height: 60px;
 	display: flex;
-	box-shadow: 0px 10px 15px #141414;
+	box-shadow: 0px 10px 15px (--website-background);
 `;
 
 export const NavLink = styled(Link)`
-	color: #a1a1a1;
+	color: var(--secondary-text);
 	display: flex;
 	align-items: center;
 	text-decoration: none;
 	padding: 0 1rem;
 	cursor: pointer;
 	&.active {
-		color: #8d62dd;
+		color: var(--pimary-color);
 	}
 
 	position: relative;
@@ -29,7 +29,7 @@ export const NavLink = styled(Link)`
 		height: 4px;
 		top: 100%;
 		left: 0;
-		background: #8d62dd;
+		background: var(--pimary-color);
 		transition: transform 0.3s;
 		transform: scaleX(0);
 		transform-origin: right;
