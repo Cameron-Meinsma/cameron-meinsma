@@ -31,3 +31,17 @@
 	margin: 0 auto;
 	color: var(--primary-text);
 }
+
+.Academics a,
+.Academics .UniDegrees a {
+	position: relative;
+	background: linear-gradient(var(--primary-text), var(--primary-text)) left
+		bottom no-repeat;
+	background-size: 0% 2px;
+	transition: all 200ms ease-in-out;
+}
+
+.Academics a:hover,
+.Academics .UniDegrees a:hover {
+	background-size: 100% 3px;
+}

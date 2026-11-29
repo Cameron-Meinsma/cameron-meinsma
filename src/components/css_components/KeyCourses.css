@@ -3,20 +3,6 @@
 	margin: 75px 0px 50px;
 }
 
-.card {
-	background-color: var(--container-background);
-	border: 7.5px solid var(--border-color);
-	transition: all 200ms ease-in-out;
-	border-radius: 0px;
-}
-
-.card:hover {
-	box-shadow: 10px 10px 0px var(--container-shadow);
-	background-color: var(--website-background);
-	border: 7.5px solid var(--border-color);
-	transition: all 200ms ease-in-out;
-}
-
 /* education-group key courses inside visible container */
 .Academics .KeyCourses .uni-taught {
 	float: right;
@@ -34,18 +20,6 @@
 	font-size: 17.5px;
 	font-weight: 600;
 	padding-bottom: 15px;
-}
-
-.Academics .KeyCourses a {
-	position: relative;
-	background: linear-gradient(var(--primary-text), var(--primary-text)) left
-		bottom no-repeat;
-	background-size: 0% 2px;
-	transition: all 200ms ease-in-out;
-}
-
-.Academics .KeyCourses a:hover {
-	background-size: 100% 3px;
 }
 
 .Academics .KeyCourses .course-description {

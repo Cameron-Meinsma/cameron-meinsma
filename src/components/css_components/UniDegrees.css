@@ -3,19 +3,6 @@
 	margin-bottom: 50px;
 }
 
-.Academics .degree-container .UniDegrees {
-	padding: 40px 35px;
-	background-color: var(--container-background);
-	border: 5px solid var(--border-color);
-}
-
-.Academics .degree-container .UniDegrees:hover {
-	box-shadow: 10px 10px 0px var(--border-color);
-	transform: scale(1.025);
-	border: 5px solid var(--border-color);
-	transition: all 200ms ease-in-out;
-}
-
 /* education-group degrees inside visible container */
 .Academics .UniDegrees .uni {
 	margin-bottom: 20px;
@@ -41,13 +28,13 @@
 	font-weight: 500;
 }
 
-.Academics .UniDegrees .degree-specialization {
-	margin-bottom: 15px;
-}
-
 .Academics .UniDegrees .degree-date,
 .Academics .UniDegrees .cgpa,
 .Academics .UniDegrees .degree-skills {
 	font-size: 15px;
 	color: var(--secondary-text);
+}
+
+.Academics .UniDegrees .cgpa {
+	padding-top: 12.5px;
 }

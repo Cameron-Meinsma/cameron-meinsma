@@ -4,21 +4,7 @@
 }
 
 .Academics .AllCertifications h3 {
-	margin-bottom: 50px;
-}
-
-.Academics .certifications-container .Certifications {
-	max-width: 450px;
-	padding: 40px 35px;
-	background-color: var(--container-background);
-	margin-bottom: 50px;
-	border: 5px solid var(--secondary-text);
-}
-
-.Academics .certifications-container .Certifications:hover {
-	box-shadow: 12.5px 12.5px 0px var(--container-background);
-	transform: scale(1.025);
-	transition: all 200ms ease-in-out;
+	margin: 50px auto;
 }
 
 /* education-group key courses inside visible container */
