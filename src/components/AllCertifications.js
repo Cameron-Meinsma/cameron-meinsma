@@ -8,8 +8,8 @@ const AllCertifications = () => {
 			<div className="programming">
 				<h3>Programming</h3>
 				<div className="container">
-					<div className="row gx-4 certifications">
-						<div className="col-3">
+					<div className="row certifications">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -21,7 +21,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -33,7 +33,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -45,7 +45,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -57,7 +57,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -69,7 +69,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -81,7 +81,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-3">
+						<div className="col-md-3">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="SheCodes"
@@ -100,7 +100,7 @@ const AllCertifications = () => {
 				<h3>English</h3>
 				<div className="container">
 					<div className="row gx-4 certifications">
-						<div className="col-4">
+						<div className="col-md-4">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="International Baccalaureate"
@@ -112,7 +112,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-4">
+						<div className="col-md-4">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="Nuffic"
@@ -124,7 +124,7 @@ const AllCertifications = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-4">
+						<div className="col-md-4">
 							<div className="certifications-container">
 								<Certifications
 									certification_company="Anglia Examinations"

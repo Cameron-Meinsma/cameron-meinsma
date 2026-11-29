@@ -11,7 +11,14 @@ const Academics = () => {
 		<div className="Academics">
 			<title>Academics</title>
 			<div className="container-academics">
-				<h1>Academic Background</h1>
+				<div className="row row-spacing">
+					<div className="col row-spacing"></div>
+				</div>
+				<div className="row justify-content-around academic-background-row">
+					<div className="col-7 academic-background-col">
+						<h1>Academic Background</h1>
+					</div>
+				</div>
 				<h6>
 					These diplomas and certificates have shaped me into the tech
 					enthusiast that I am today.

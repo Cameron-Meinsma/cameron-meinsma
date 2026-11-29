@@ -10,9 +10,9 @@ const AllUniDegrees = () => {
 		<div className="AllUniDegrees">
 			<div className="education">
 				<h2>Education</h2>
-				<div className="container">
-					<div className="row justify-content-center degrees">
-						<div className="col-5">
+				<div className="d-flex">
+					<div className="row justify-content-center align-items-stretch degrees">
+						<div className="col-md-4 display: flex">
 							<div className="degree-container">
 								<UniDegrees
 									uni_link="https://www.rug.nl/"
@@ -29,7 +29,7 @@ const AllUniDegrees = () => {
 								/>
 							</div>
 						</div>
-						<div className="col-5">
+						<div className="col-md-4 display: flex">
 							<div className="degree-container">
 								<UniDegrees
 									uni_link="https://www.uva.nl/en"
