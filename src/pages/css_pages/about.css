@@ -1,0 +1,34 @@
+.About h1 {
+	padding-top: 250px;
+	font-weight: 700;
+	text-align: center;
+}
+
+.About .sub-heading {
+	text-align: center;
+	margin-bottom: 85px !important;
+}
+
+.About h2 {
+	font-weight: 700;
+}
+
+.About .about-me {
+	max-width: 875px;
+	margin: 0 auto;
+}
+
+.About .technical-skills {
+	margin-top: 50px;
+	max-width: 900px;
+}
+
+.About img {
+	max-width: 50px;
+}
+
+.About .technical-skills a {
+	color: var(--primary-text);
+	text-decoration: none;
+	padding-top: 10px;
+}
