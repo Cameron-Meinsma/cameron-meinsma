@@ -30,6 +30,25 @@ const Home = () => {
 					</a>
 				</div>
 			</div>
+			<div className="current-projects">
+				<h3>Current Projects</h3>
+				<h6>This Portfolio Website</h6>
+				<ul>
+					<li>
+						# TODO: Make the 'Show Description' buttons stick to the bottom of
+						the cards.
+					</li>
+					<li>
+						# TODO: Add 'Show Description' buttons to the 'Certifications' cards
+					</li>
+					<li># TODO: Update the 'Contact' page to include a 'form'</li>
+					<li># TODO: Update the 'footer'</li>
+					<li># TODO: Update the 'navbar'</li>
+					<li># TODO: Update the 'Home' page</li>
+					<li># TODO: Update styling</li>
+					<li># TODO: Update the README.md</li>
+				</ul>
+			</div>
 		</div>
 	);
 };
