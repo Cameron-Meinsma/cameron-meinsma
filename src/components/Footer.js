@@ -1,23 +1,40 @@
 import React from "react";
 
+/* css */
+import "./css_components/Footer.css";
+
 const Footer = () => {
 	return (
 		<div className="Footer">
-			Contact Me:
-			<a
-				href="www.linkedin.com/in/cameron-meinsma"
-				target="_blank"
-				rel="noreferrer"
-			>
-				LinkedIn
-			</a>
-			<a
-				href="https://github.com/Cameron-Meinsma"
-				target="_blank"
-				rel="noreferrer"
-			>
-				GitHub
-			</a>
+			<h6>This portfolio is actively under construction</h6>
+			<div className="container contact-btns">
+				<div className="row justify-content-around gx-3">
+					<a
+						className="btn col-3 github"
+						target="_blank"
+						href="https://github.com/Cameron-Meinsma"
+						rel="noreferrer"
+					>
+						GitHub
+					</a>
+					<a
+						className="btn col-3 linkedin"
+						target="_blank"
+						href="https://linkedin.com/in/cameron-meinsma"
+						rel="noreferrer"
+					>
+						LinkedIn
+					</a>
+					<a
+						className="btn col-3 email"
+						target="_blank"
+						href="mailto:cameronmeinsma@gmail.com"
+						rel="noreferrer"
+					>
+						Email
+					</a>
+				</div>
+			</div>
 		</div>
 	);
 };

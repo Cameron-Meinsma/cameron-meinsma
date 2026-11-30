@@ -1,26 +1,35 @@
 import React from "react";
 
+/* css */
+import "./css_pages/index.css";
+
 const Home = () => {
 	return (
 		<div className="Home">
 			<title>Home</title>
-			<h1>Cameron Meinsma Portfolio Home</h1>
-			Workflow
-			<ol>
-				<li>Terminal: Write 'npm start'</li>
-				<li>Create Changes</li>
-				<li>Save Changes</li>
-				<li>VSCode side panel button: Click 'Source Contrli'</li>
-				<li>VSCode Source Contrli Plus Icon: Click 'Stage Changes'</li>
-				<li>VSCode Source Contrli Message Textbox: Write Message</li>
-				<li>VSCode Source Contrli Commit button: Click 'Commit'</li>
-				<li>VSCode Source Contrli Sync Changes button: Click 'Sync Changes'</li>
-				<li>VSCode Popup: Click 'OK'</li>
-				<li>Terminal: Hit 'Ctrl+c'</li>
-				<li>Terminal: Write 'netlify deploy --prod'</li>
-				<li>Repeat</li>
-			</ol>
-			<footer>Cameron Meinsma</footer>
+			<h1>Cameron Meinsma</h1>
+			<h6 className="sub-heading">
+				MA Digital Humanities Graduate & Aspiring Full-Stack Developer
+			</h6>
+			<div className="container projects-contact-btns">
+				<div className="row justify-content-around gx-3">
+					<a
+						className="btn col-5 go-to-projects"
+						href="/projects"
+						rel="noreferrer"
+					>
+						Check Out My Projects!
+					</a>
+
+					<a
+						className="btn col-5 go-to-contact"
+						href="/contact"
+						rel="noreferrer"
+					>
+						Let's Get In Contact!
+					</a>
+				</div>
+			</div>
 		</div>
 	);
 };
