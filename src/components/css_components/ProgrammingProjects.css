@@ -59,13 +59,7 @@
 	color: var(--primary-text);
 }
 
-.Projects .ProgrammingProjectsFooter .github {
-	border: none;
-	background-color: var(--border-color);
-	padding: 12.5px;
-	text-align: center;
-}
-
+.Projects .ProgrammingProjectsFooter .github,
 .Projects .ProgrammingProjectsFooter .live-demo {
 	border: none;
 	background-color: var(--border-color);

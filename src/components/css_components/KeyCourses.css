@@ -24,9 +24,35 @@
 
 .Academics .KeyCourses .course-description {
 	margin-top: 15px;
+	margin-bottom: -15px;
 }
 
 .Academics .KeyCourses .gpa,
 .Academics .KeyCourses .course-skills {
 	color: var(--secondary-text);
+}
+
+.Academics .KeyCourses .KeyCoursesFooter {
+	border-top: 0;
+	background-color: var(--container-background);
+}
+
+.Academics .KeyCoursesFooter button {
+	text-decoration: none;
+	color: #fff;
+	border-radius: 0px;
+	border: 3px solid var(--border-color);
+}
+
+.Academics .KeyCoursesFooter button:hover {
+	background-color: var(--container-backbround);
+	border: 3px solid var(--border-color);
+	color: var(--primary-text);
+	transition: all 200ms ease-in-out;
+}
+
+.Academics .KeyCoursesFooter .show-hide-description {
+	background-color: var(--border-color);
+	padding: 12.5px;
+	text-align: center;
 }
