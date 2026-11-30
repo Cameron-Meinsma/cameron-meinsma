@@ -15,9 +15,9 @@ const KeyCourses = ({
 	gpa,
 	course_skills,
 	course_description,
+	descriptionVisibility,
 }) => {
 	const [isVisible, setIsVisible] = useState(false);
-
 	let uni_taught_badge = null;
 	if (uni_taught === "UvA") {
 		uni_taught_badge = (
@@ -31,27 +31,36 @@ const KeyCourses = ({
 
 	return (
 		<div className="KeyCourses">
-			{uni_taught_badge}
-			<div className="course">
-				<a href={course_catalogue_link} target="_blank" rel="noreferrer">
-					<FontAwesomeIcon icon={faBookBookmark} />
-					<span className="course-name">{course_name}</span>
-				</a>
+			<div className="card-body p-4">
+				{uni_taught_badge}
+				<div className="course">
+					<a href={course_catalogue_link} target="_blank" rel="noreferrer">
+						<FontAwesomeIcon icon={faBookBookmark} />
+						<span className="course-name">{course_name}</span>
+					</a>
+				</div>
+				<div className="gpa">
+					<FontAwesomeIcon icon={faAward} />
+					GPA: {gpa} / 10
+				</div>
+				<div className="course-skills">
+					<FontAwesomeIcon icon={faBarsProgress} />
+					Skills: {course_skills}
+				</div>
+				{isVisible && (
+					<div className="course-description">{course_description}</div>
+				)}
 			</div>
-			<div className="gpa">
-				<FontAwesomeIcon icon={faAward} />
-				GPA: {gpa} / 10
+			<div className="card-footer KeyCoursesFooter">
+				<div className="row gx-1">
+					<button
+						className="show-hide-description"
+						onClick={() => setIsVisible(!isVisible)}
+					>
+						{isVisible ? "Hide Description" : "Show Description"}
+					</button>
+				</div>
 			</div>
-			<div className="course-skills">
-				<FontAwesomeIcon icon={faBarsProgress} />
-				Skills: {course_skills}
-			</div>
-			{isVisible && (
-				<div className="course-description">{course_description}</div>
-			)}
-			<button onClick={() => setIsVisible(!isVisible)}>
-				{isVisible ? "Hide Description" : "Show Description"}
-			</button>
 		</div>
 	);
 };
