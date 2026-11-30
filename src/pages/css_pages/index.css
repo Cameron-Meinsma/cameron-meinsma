@@ -1,0 +1,29 @@
+.Home h1 {
+	padding-top: 250px;
+	font-weight: 700;
+	text-align: center;
+}
+
+.Home .sub-heading {
+	text-align: center;
+	margin-bottom: 85px;
+	max-width: 460px;
+}
+
+.Home .projects-contact-btns {
+	max-width: 800px;
+}
+
+.Home .projects-contact-btns .btn {
+	border-radius: 0px;
+	border: 7.5px solid var(--border-color);
+	background-color: var(--container-background);
+	font-size: 25px;
+}
+
+.Home .projects-contact-btns .btn:hover {
+	background-color: var(--background-color);
+	border: 7.5px solid var(--border-color);
+	color: var(--primary-text);
+	box-shadow: 10px 10px 0px var(--container-shadow);
+}
