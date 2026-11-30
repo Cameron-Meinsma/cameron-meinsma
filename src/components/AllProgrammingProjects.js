@@ -8,6 +8,7 @@ import analysing_data_assignment_2 from "../pages/images/analysing_data_assignme
 import ma_dh_thesis_v2 from "../pages/images/ma_dh_thesis_v2.png";
 import clock_app from "../pages/images/clock_app.png";
 import collecting_data_assignment_3_resubmission from "../pages/images/collecting_data_assignment_3_resubmission.png";
+import programming_portfolio from "../pages/images/programming_portfolio.png";
 
 const AllProgrammingProjects = () => {
 	return (
@@ -77,6 +78,15 @@ const AllProgrammingProjects = () => {
 							programming_project_description="I used Selenium and BeautifulSoup in Python, to scrape data and visualize it."
 							programming_project_live_link="#"
 							programming_project_github_repo="https://github.com/Cameron-Meinsma/Assignment_3_Resubmission.git"
+						/>
+						<ProgrammingProjectsGroup
+							image={programming_portfolio}
+							programming_project_company="Other"
+							programming_project_name="Cameron Meinsma's Programming Portfolio Website"
+							programming_project_skills="React.js, CSS, & HTML"
+							programming_project_description="I am using React.js to build a programming portfolio website."
+							programming_project_live_link="https://cameron-meinsma.netlify.app/"
+							programming_project_github_repo="https://github.com/Cameron-Meinsma/cameron-meinsma.git"
 						/>
 					</div>
 				</div>
