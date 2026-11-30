@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
 	faAward,
@@ -16,6 +16,8 @@ const KeyCourses = ({
 	course_skills,
 	course_description,
 }) => {
+	const [isVisible, setIsVisible] = useState(false);
+
 	let uni_taught_badge = null;
 	if (uni_taught === "UvA") {
 		uni_taught_badge = (
@@ -44,7 +46,12 @@ const KeyCourses = ({
 				<FontAwesomeIcon icon={faBarsProgress} />
 				Skills: {course_skills}
 			</div>
-			<div className="course-description">{course_description}</div>
+			<button onClick={() => setIsVisible(!isVisible)}>
+				{isVisible ? "Less" : "More"}
+			</button>
+			{isVisible && (
+				<div className="course-description">{course_description}</div>
+			)}
 		</div>
 	);
 };
