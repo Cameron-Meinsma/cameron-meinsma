@@ -36,9 +36,9 @@ const About = () => {
 					skills by enrolling in a front-end development bootcamp.
 				</p>
 				<p>
-					Thus, I suppose it is not surprising that I have a passion for
-					full-stack development, seeing as my degrees were also not limiting
-					themselves to one field either.
+					Thus, it should not come as a surprise that I have a passion for
+					full-stack development, seeing as neither my degrees nor I, limited
+					oneselves to solely one field.
 				</p>
 			</div>
 			<div className="container technical-skills">
