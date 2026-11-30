@@ -46,12 +46,12 @@ const KeyCourses = ({
 				<FontAwesomeIcon icon={faBarsProgress} />
 				Skills: {course_skills}
 			</div>
-			<button onClick={() => setIsVisible(!isVisible)}>
-				{isVisible ? "Less" : "More"}
-			</button>
 			{isVisible && (
 				<div className="course-description">{course_description}</div>
 			)}
+			<button onClick={() => setIsVisible(!isVisible)}>
+				{isVisible ? "Less" : "More"}
+			</button>
 		</div>
 	);
 };
