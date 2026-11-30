@@ -50,7 +50,7 @@ const KeyCourses = ({
 				<div className="course-description">{course_description}</div>
 			)}
 			<button onClick={() => setIsVisible(!isVisible)}>
-				{isVisible ? "Less" : "More"}
+				{isVisible ? "Hide Description" : "Show Description"}
 			</button>
 		</div>
 	);
