@@ -11,6 +11,7 @@ const Contact = () => {
 			<h6 className="sub-heading">
 				I am open to junior roles, traineeships, and tech chats!
 			</h6>
+
 			<div className="container contact-btns">
 				<div className="row justify-content-around gx-3">
 					<a
