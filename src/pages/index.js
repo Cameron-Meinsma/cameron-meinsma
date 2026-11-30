@@ -1,9 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 
 /* css */
 import "./css_pages/index.css";
 
 const Home = () => {
+	const [isVisible, setIsVisible] = useState(false);
 	return (
 		<div className="Home">
 			<title>Home</title>
