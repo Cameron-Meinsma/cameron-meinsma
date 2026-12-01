@@ -47,6 +47,8 @@ const Home = () => {
 					<li># TODO: Update the 'Home' page</li>
 					<li># TODO: Update styling</li>
 					<li># TODO: Update the README.md</li>
+					<li># TODO: Update the badges</li>
+					<li># TODO: Optimize it for mobile</li>
 				</ul>
 			</div>
 		</div>
