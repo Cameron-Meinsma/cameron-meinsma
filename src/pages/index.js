@@ -34,9 +34,6 @@ const Home = () => {
 				<h3>Current Projects</h3>
 				<h6>This Portfolio Website</h6>
 				<ul>
-					<li>
-						# TODO: Add 'Show Description' buttons to the 'Certifications' cards
-					</li>
 					<li># TODO: Update the 'Contact' page to include a 'form'</li>
 					<li># TODO: Update the 'footer'</li>
 					<li># TODO: Update the 'navbar'</li>

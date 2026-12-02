@@ -16,18 +16,6 @@
 	background-color: #7f4cf0;
 }
 
-.Academics .Certifications .certification-company-nuffic {
-	background-color: #5467ae;
-}
-
-.Academics .Certifications .certification-company-anglia-examinations {
-	background-color: #0082c0;
-}
-
-.Academics .Certifications .certification-company-international-baccalaureate {
-	background-color: #014c8e;
-}
-
 .Academics .Certifications .certification {
 	font-size: 17.5px;
 	font-weight: 600;
@@ -36,9 +24,31 @@
 
 .Academics .Certifications .certification-description {
 	margin-top: 15px;
+	margin-bottom: -15px;
 }
 
 .Academics .Certifications .certification-date,
 .Academics .Certifications .certification-skills {
 	color: var(--secondary-text);
+}
+
+.Academics .CertificationsFooter .card-footer {
+	border-top: 0;
+	background-color: var(--container-backbround);
+}
+
+.Academics .CertificationsFooter button {
+	text-decoration: none;
+	background-color: var(--border-color);
+	color: #fff;
+	border-radius: 0px;
+	border: 3px solid var(--border-color);
+	padding: 12.5px;
+}
+
+.Academics .CertificationsFooter button:hover {
+	background-color: var(--container-backbround);
+	border: 3px solid var(--border-color);
+	color: var(--primary-text);
+	transition: all 200ms ease-in-out;
 }
