@@ -1,5 +1,5 @@
 import React from "react";
-import KeyCourses from "../components/KeyCourses";
+import KeyCourses from "./KeyCourses";
 
 const AllKeyCourses = () => {
 	return (

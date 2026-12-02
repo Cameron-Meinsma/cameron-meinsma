@@ -4,7 +4,7 @@ import ProgrammingProjects from "./ProgrammingProjects";
 import ProgrammingProjectImages from "./ProgrammingProjectImages";
 import ProgrammingProjectsFooter from "./ProgrammingProjectsFooter";
 
-import "./css_components/ProgrammingProjects.css";
+import "../css_components/ProgrammingProjects.css";
 
 const ProgrammingProjectsGroup = ({
 	image,

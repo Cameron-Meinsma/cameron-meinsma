@@ -6,7 +6,7 @@ import {
 	faAward,
 	faBarsProgress,
 } from "@fortawesome/free-solid-svg-icons";
-import "./css_components/UniDegrees.css";
+import "../css_components/UniDegrees.css";
 
 const UniDegrees = ({
 	uni_link,

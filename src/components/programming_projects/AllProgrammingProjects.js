@@ -1,14 +1,14 @@
 import React from "react";
 import ProgrammingProjectsGroup from "./ProgrammingProjectsGroup";
 
-import react_weather_app_pic from "../pages/images/react_weather_app.png";
-import chatquine from "../pages/images/chatquine.jpeg";
-import dh_tools_and_methods_website from "../pages/images/dh_tools_and_methods_website.png";
-import analysing_data_assignment_2 from "../pages/images/analysing_data_assignment_2.png";
-import ma_dh_thesis_v2 from "../pages/images/ma_dh_thesis_v2.png";
-import clock_app from "../pages/images/clock_app.png";
-import collecting_data_assignment_3_resubmission from "../pages/images/collecting_data_assignment_3_resubmission.png";
-import programming_portfolio from "../pages/images/programming_portfolio.png";
+import react_weather_app_pic from "../../pages/images/react_weather_app.png";
+import chatquine from "../../pages/images/chatquine.jpeg";
+import dh_tools_and_methods_website from "../../pages/images/dh_tools_and_methods_website.png";
+import analysing_data_assignment_2 from "../../pages/images/analysing_data_assignment_2.png";
+import ma_dh_thesis_v2 from "../../pages/images/ma_dh_thesis_v2.png";
+import clock_app from "../../pages/images/clock_app.png";
+import collecting_data_assignment_3_resubmission from "../../pages/images/collecting_data_assignment_3_resubmission.png";
+import programming_portfolio from "../../pages/images/programming_portfolio.png";
 
 const AllProgrammingProjects = () => {
 	return (

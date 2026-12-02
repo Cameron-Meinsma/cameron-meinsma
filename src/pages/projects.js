@@ -1,5 +1,5 @@
 import React from "react";
-import AllProgrammingProjects from "../components/AllProgrammingProjects";
+import AllProgrammingProjects from "../components/programming_projects/AllProgrammingProjects";
 
 /* css */
 import "./css_pages/projects.css";

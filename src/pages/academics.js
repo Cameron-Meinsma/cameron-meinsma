@@ -1,7 +1,7 @@
 import React from "react";
-import AllUniDegrees from "../components/AllUniDegrees";
-import AllKeyCourses from "../components/AllKeyCourses";
-import AllCertifications from "../components/AllCertifications";
+import AllUniDegrees from "../components/degrees/AllUniDegrees";
+import AllKeyCourses from "../components/courses/AllKeyCourses";
+import AllCertifications from "../components/certifications/AllCertifications";
 
 /* CSS */
 import "./css_pages/academics.css";

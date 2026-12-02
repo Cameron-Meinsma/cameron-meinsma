@@ -6,7 +6,7 @@ import {
 	faBookBookmark,
 } from "@fortawesome/free-solid-svg-icons";
 
-import "./css_components/KeyCourses.css";
+import "../css_components/KeyCourses.css";
 
 const KeyCourses = ({
 	uni_taught,
@@ -15,7 +15,6 @@ const KeyCourses = ({
 	gpa,
 	course_skills,
 	course_description,
-	descriptionVisibility,
 }) => {
 	const [isVisible, setIsVisible] = useState(false);
 	let uni_taught_badge = null;

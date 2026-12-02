@@ -1,5 +1,5 @@
 import React from "react";
-import "./css_components/ProgrammingProjects.css";
+import "../css_components/ProgrammingProjects.css";
 
 const ProgrammingProjectsFooter = ({
 	programming_project_live_link,

@@ -6,7 +6,7 @@ import {
 	faCalendarDays,
 } from "@fortawesome/free-solid-svg-icons";
 
-import "./css_components/Certifications.css";
+import "../css_components/Certifications.css";
 
 const Certifications = ({
 	certification_link,

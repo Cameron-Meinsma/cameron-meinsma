@@ -2,8 +2,8 @@ import React from "react";
 import UniDegrees from "./UniDegrees";
 
 /* Images */
-import uva_logo from "../pages/images/uva_logo.png";
-import rug_logo from "../pages/images/rug_logo.png";
+import uva_logo from "../../pages/images/uva_logo.png";
+import rug_logo from "../../pages/images/rug_logo.png";
 
 const AllUniDegrees = () => {
 	return (
