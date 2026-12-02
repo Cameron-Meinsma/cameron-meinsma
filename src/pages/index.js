@@ -35,10 +35,6 @@ const Home = () => {
 				<h6>This Portfolio Website</h6>
 				<ul>
 					<li>
-						# TODO: Make the 'Show Description' buttons stick to the bottom of
-						the cards.
-					</li>
-					<li>
 						# TODO: Add 'Show Description' buttons to the 'Certifications' cards
 					</li>
 					<li># TODO: Update the 'Contact' page to include a 'form'</li>

@@ -32,16 +32,18 @@
 	color: var(--secondary-text);
 }
 
-.Academics .KeyCourses .KeyCoursesFooter {
+.Academics .KeyCoursesFooter .card-footer {
 	border-top: 0;
-	background-color: var(--container-background);
+	background-color: var(--container-backbround);
 }
 
 .Academics .KeyCoursesFooter button {
 	text-decoration: none;
+	background-color: var(--border-color);
 	color: #fff;
 	border-radius: 0px;
 	border: 3px solid var(--border-color);
+	padding: 12.5px;
 }
 
 .Academics .KeyCoursesFooter button:hover {
