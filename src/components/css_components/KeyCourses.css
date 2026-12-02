@@ -52,9 +52,3 @@
 	color: var(--primary-text);
 	transition: all 200ms ease-in-out;
 }
-
-.Academics .KeyCoursesFooter .show-hide-description {
-	background-color: var(--border-color);
-	padding: 12.5px;
-	text-align: center;
-}
