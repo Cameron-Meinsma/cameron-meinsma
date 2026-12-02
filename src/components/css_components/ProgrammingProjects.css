@@ -5,6 +5,10 @@
 
 /* badge color */
 .Projects .ProgrammingProjects .programming-project-company {
+	background-color: var(--border-color);
+}
+
+.Projects .ProgrammingProjects .programming-project-company {
 	float: right;
 }
 

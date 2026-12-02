@@ -24,9 +24,15 @@ const ProgrammingProjects = ({
 				{programming_project_company}
 			</div>
 		);
-	} else {
+	} else if (programming_project_company === "UG") {
 		programming_project_badge = (
 			<div className="badge programming-project-company programming-project-company-ug">
+				{programming_project_company}
+			</div>
+		);
+	} else {
+		programming_project_badge = (
+			<div className="badge programming-project-company programming-project-company-other">
 				{programming_project_company}
 			</div>
 		);
