@@ -33,4 +33,4 @@ GitHub
 
 **Short Term Goal**
 
-> Land a Front-End Development Job/Traineeship
+> Land a Front-End/Full-Stack Development Job/Traineeship
