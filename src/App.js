@@ -1,6 +1,6 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
-import Navbar from "./components/Navbar";
+import NavigationBar from "./components/NavigationBar";
 import Footer from "./components/Footer";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./pages";
@@ -15,7 +15,7 @@ function App() {
 	return (
 		<div className="App">
 			<Router>
-				<Navbar />
+				<NavigationBar />
 				<Routes>
 					<Route exact path="/" element={<Home />} />
 					<Route exact path="/about" element={<About />} />
