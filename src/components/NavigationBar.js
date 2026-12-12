@@ -1,21 +1,35 @@
 import React from "react";
-import Container from "react-bootstrap/Container";
-import Nav from "react-bootstrap/Nav";
-import Navbar from "react-bootstrap/Navbar";
+import { Container, Navbar, Nav, NavLink } from "react-bootstrap";
+import { Link } from "react-router-dom";
+
+/* CSS */
+import "./NavigationBar.css";
 
 const NavigationBar = () => {
 	return (
-		<Navbar expand="lg" className="bg-body-tertiary sticky-top">
-			<Container>
-				<Navbar.Brand href="./">Cameron Meinsma</Navbar.Brand>
+		<Navbar expand="lg" className="bg-body-tertiary sticky-top navbar">
+			<Container className="navbar-container">
+				<Navbar.Brand className="brand" href="./">
+					Cameron Meinsma
+				</Navbar.Brand>
 				<Navbar.Toggle aria-controls="basic-navbar-nav" />
 				<Navbar.Collapse id="basic-navbar-nav">
-					<Nav className="me-auto">
-						<Nav.Link href="./">Home</Nav.Link>
-						<Nav.Link href="/about">About</Nav.Link>
-						<Nav.Link href="/academics">Academics</Nav.Link>
-						<Nav.Link href="/projects">Projects</Nav.Link>
-						<Nav.Link href="/contact">Contact</Nav.Link>
+					<Nav className="mr-auto" defaultActiveKey={1}>
+						<NavLink className="links" eventKey={1} as={Link} to="./">
+							Home
+						</NavLink>
+						<NavLink className="links" eventKey={2} as={Link} to="/about">
+							About
+						</NavLink>
+						<NavLink className="links" eventKey={3} as={Link} to="/academics">
+							Academics
+						</NavLink>
+						<NavLink className="links" eventKey={4} as={Link} to="/projects">
+							Projects
+						</NavLink>
+						<NavLink className="links" eventKey={5} as={Link} to="/contact">
+							Contact
+						</NavLink>
 					</Nav>
 				</Navbar.Collapse>
 			</Container>

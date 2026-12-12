@@ -1,0 +1,15 @@
+.navbar {
+	background-color: var(--website-background);
+}
+.links {
+	color: var(--secondary-text);
+}
+
+.brand,
+.links:hover {
+	color: var(--primary-text) !important;
+}
+
+.active {
+	color: var(--headings) !important;
+}
