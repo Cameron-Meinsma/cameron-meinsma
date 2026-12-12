@@ -36,7 +36,6 @@ const Home = () => {
 				<ul>
 					<li># TODO: Update the 'Contact' page to include a 'form'</li>
 					<li># TODO: Update the 'footer'</li>
-					<li># TODO: Update the 'navbar'</li>
 					<li># TODO: Update the 'Home' page</li>
 					<li># TODO: Update styling</li>
 					<li># TODO: Optimize it for mobile</li>
