@@ -3,7 +3,7 @@ import { Container, Navbar, Nav, NavLink } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
 /* CSS */
-import "./NavigationBar.css";
+import "./css_components/NavigationBar.css";
 
 const NavigationBar = () => {
 	return (
