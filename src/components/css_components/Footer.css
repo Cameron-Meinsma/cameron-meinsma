@@ -7,13 +7,11 @@
 
 .Footer .personal-info img {
 	max-width: 60px;
-	display: inline-block;
 }
 
 .Footer .personal-info .footer-name {
 	font-size: 25px;
-	font-weight: 500;
-	vertical-align: middle;
+	padding-top: 12px;
 }
 
 .Footer .personal-info .footer-introduction-text {
