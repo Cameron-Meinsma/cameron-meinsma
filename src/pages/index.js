@@ -9,8 +9,15 @@ const Home = () => {
 			<title>Home</title>
 			<h1>Cameron Meinsma</h1>
 			<h6 className="sub-heading">
-				MA Digital Humanities Graduate & Aspiring Full-Stack Developer
+				MA Digital Humanities | Python & Front-End Development Experience
 			</h6>
+			<p className="introduction-text">
+				I am an aspiring full-stack developer with data analysis experience.
+				<br />
+				This Portfolio showcases the projects that I have been working on and
+				the academic ways in which I am trying to elevate my programming skills.
+			</p>
+
 			<div className="container projects-contact-btns">
 				<div className="row justify-content-around gx-3">
 					<a
