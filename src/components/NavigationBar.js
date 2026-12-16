@@ -15,7 +15,7 @@ const NavigationBar = () => {
 				<Navbar.Brand className="brand" href="./">
 					<img
 						src={cm_husky_logo}
-						alt="Cameron Meinsma Husky Logo"
+						alt="Cameron Meinsma's Husky Logo"
 						width={40}
 					/>
 				</Navbar.Brand>
