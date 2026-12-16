@@ -2,6 +2,9 @@ import React from "react";
 import { Container, Navbar, Nav, NavLink } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
+/* images */
+import cm_husky_logo from "../pages/images/my_icons/cm_husky_logo.png";
+
 /* CSS */
 import "./css_components/NavigationBar.css";
 
@@ -10,7 +13,11 @@ const NavigationBar = () => {
 		<Navbar expand="lg" className="bg-body-tertiary sticky-top navbar">
 			<Container className="navbar-container">
 				<Navbar.Brand className="brand" href="./">
-					Cameron Meinsma
+					<img
+						src={cm_husky_logo}
+						alt="Cameron Meinsma Husky Logo"
+						width={40}
+					/>
 				</Navbar.Brand>
 				<Navbar.Toggle aria-controls="basic-navbar-nav" />
 				<Navbar.Collapse id="basic-navbar-nav">
