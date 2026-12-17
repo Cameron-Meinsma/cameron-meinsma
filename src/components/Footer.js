@@ -58,28 +58,6 @@ const Footer = () => {
 							</div>
 						</div>
 					</div>
-
-					<div className="col-md-4 navigation-links text-end">
-						<a className="btn" href="./">
-							Home
-						</a>
-						<br />
-						<a className="btn" href="./about">
-							About
-						</a>
-						<br />
-						<a className="btn" href="./academics">
-							Academics
-						</a>
-						<br />
-						<a className="btn" href="./projects">
-							Projects
-						</a>
-						<br />
-						<a className="btn" href="./contact">
-							Contact
-						</a>
-					</div>
 				</div>
 				<div className="row">
 					<div className="col-md-12 text-center copyright-text">
