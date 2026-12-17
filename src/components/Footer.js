@@ -37,7 +37,7 @@ const Footer = () => {
 									href="https://github.com/Cameron-Meinsma"
 									rel="noreferrer"
 								>
-									<FontAwesomeIcon icon={faGithub} />
+									GitHub
 								</a>
 								<a
 									className="btn linkedin"
